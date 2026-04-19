@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Battleship">
+  <rect width="640" height="160" fill="none"/>
+  <g fill="#11384d">
+    <path d="M60 102 L140 78 H500 L580 102 L500 126 H140 Z"/>
+  </g>
+  <g fill="#1f7ca3">
+    <rect x="168" y="54" width="280" height="28" rx="6"/>
+    <rect x="448" y="60" width="56" height="22" rx="5"/>
+    <rect x="196" y="40" width="72" height="14" rx="4"/>
+  </g>
+  <g fill="#cdeaf6" opacity="0.85">
+    <rect x="210" y="59" width="26" height="14" rx="3"/>
+    <rect x="246" y="59" width="26" height="14" rx="3"/>
+    <rect x="282" y="59" width="26" height="14" rx="3"/>
+    <rect x="318" y="59" width="26" height="14" rx="3"/>
+    <rect x="354" y="59" width="26" height="14" rx="3"/>
+  </g>
+  <g stroke="#071d29" stroke-width="5" fill="none" opacity="0.7">
+    <path d="M92 101 H548"/>
+    <path d="M154 77 H486"/>
+  </g>
+</svg>

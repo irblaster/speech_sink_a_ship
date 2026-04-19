@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Battleship">
+  <rect width="640" height="160" fill="none"/>
+  <g fill="#15314f">
+    <path d="M54 106 L150 76 H518 L594 106 L518 132 H150 Z"/>
+  </g>
+  <g fill="#2f86bf">
+    <rect x="174" y="50" width="330" height="30" rx="6"/>
+    <rect x="260" y="30" width="74" height="20" rx="5"/>
+    <rect x="346" y="36" width="60" height="14" rx="4"/>
+    <rect x="436" y="58" width="56" height="18" rx="5"/>
+  </g>
+  <g fill="#d7f0ff" opacity="0.86">
+    <rect x="198" y="58" width="26" height="14" rx="3"/>
+    <rect x="236" y="58" width="26" height="14" rx="3"/>
+    <rect x="274" y="58" width="26" height="14" rx="3"/>
+    <rect x="312" y="58" width="26" height="14" rx="3"/>
+    <rect x="350" y="58" width="26" height="14" rx="3"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sink a Ship</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <h1>Sink a Ship</h1>
+        <p>Find and sink all hidden ships.</p>
+      </header>
+
+      <section class="controls" aria-label="Game controls">
+        <label class="control-label" for="word-list-select">Word List</label>
+        <select id="word-list-select" aria-label="Choose word list"></select>
+        <button id="new-game-btn" type="button">New Game</button>
+        <p id="status-text" aria-live="polite">Loading configuration...</p>
+      </section>
+
+      <section class="board-wrapper" aria-label="Game board area">
+        <div id="board" class="board" role="grid" aria-label="Battleship board"></div>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

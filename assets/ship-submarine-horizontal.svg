@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Submarine">
+  <rect width="640" height="160" fill="none"/>
+  <g fill="#3f2f67">
+    <rect x="86" y="84" width="468" height="46" rx="22"/>
+    <rect x="290" y="58" width="62" height="28" rx="8"/>
+  </g>
+  <g fill="#8a72c5">
+    <rect x="114" y="95" width="412" height="18" rx="9"/>
+  </g>
+  <g fill="#efe8ff" opacity="0.86">
+    <circle cx="180" cy="106" r="6"/>
+    <circle cx="216" cy="106" r="6"/>
+    <circle cx="252" cy="106" r="6"/>
+    <circle cx="288" cy="106" r="6"/>
+  </g>
+</svg>

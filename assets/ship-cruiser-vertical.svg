@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="640" viewBox="0 0 160 640" role="img" aria-label="Cruiser">
+  <rect width="160" height="640" fill="none"/>
+  <g fill="#5a3a22">
+    <path d="M106 62 L128 166 V508 L106 580 L84 508 V166 Z"/>
+  </g>
+  <g fill="#d8913a">
+    <rect x="56" y="188" width="24" height="290" rx="5"/>
+    <rect x="38" y="248" width="18" height="52" rx="4"/>
+    <rect x="46" y="308" width="12" height="46" rx="4"/>
+  </g>
+  <g fill="#fff2d8" opacity="0.86">
+    <rect x="60" y="214" width="12" height="24" rx="2"/>
+    <rect x="60" y="248" width="12" height="24" rx="2"/>
+    <rect x="60" y="282" width="12" height="24" rx="2"/>
+    <rect x="60" y="316" width="12" height="24" rx="2"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "grid": {
+    "columns": 8,
+    "rows": 6
+  },
+  "ships": [
+    { "name": "Destroyer", "size": 2 },
+    { "name": "Submarine", "size": 3 },
+    { "name": "Cruiser", "size": 3 },
+    { "name": "Battleship", "size": 4 }
+  ],
+  "words": [
+    "Anchor", "Harbor", "Compass", "Current", "Signal", "Captain", "Deck", "Beacon",
+    "Voyage", "Chart", "Mariner", "Tide", "Radar", "Cargo", "Skipper", "Stern",
+    "Bow", "Keel", "Mast", "Hull", "Port", "Starboard", "Logbook", "Wave",
+    "Sonar", "Gale", "Buoy", "Wharf", "Reef", "Depth", "Island", "Dock",
+    "Rudder", "Lantern", "Fleet", "Course", "Storm", "Knot", "Harpoon", "Bridge",
+    "Cabin", "Signalman", "Channel", "Lookout", "Sail", "Trawler", "Barge", "Pier"
+  ],
+  "rowColors": [
+    "#f7d8b6",
+    "#b9e4c9",
+    "#b8d9f7",
+    "#f5d3e1",
+    "#fff1a8",
+    "#cfc6f8"
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" role="img" aria-label="Destroyer">
+  <rect width="640" height="160" fill="none"/>
+  <g fill="#1e4e3f">
+    <path d="M70 103 L150 80 H496 L562 103 L496 124 H150 Z"/>
+  </g>
+  <g fill="#33a57f">
+    <rect x="186" y="56" width="222" height="24" rx="5"/>
+    <rect x="414" y="62" width="50" height="18" rx="4"/>
+  </g>
+  <g fill="#d8fff2" opacity="0.85">
+    <rect x="208" y="60" width="22" height="12" rx="2"/>
+    <rect x="238" y="60" width="22" height="12" rx="2"/>
+    <rect x="268" y="60" width="22" height="12" rx="2"/>
+  </g>
+</svg>

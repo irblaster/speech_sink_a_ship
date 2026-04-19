@@ -1,0 +1,12 @@
+[
+  {
+    "id": "th_words",
+    "label": "TH Words",
+    "file": "th_words.txt"
+  },
+  {
+    "id": "s_words",
+    "label": "S Words",
+    "file": "s_words.txt"
+  }
+]
